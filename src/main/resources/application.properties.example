@@ -1,0 +1,11 @@
+# Conexion PostgreSQL
+spring.datasource.url=jdbc:postgresql://host:port/postgres?currentSchema=tareas_db&prepareThreshold=0
+spring.datasource.username=
+spring.datasource.password=
+spring.datasource.driver-class-name=org.postgresql.Driver
+# Hibernate / JPA
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.default_schema=tareas_db
+# desactivar tomcat
+spring.main.web-application-type=none
